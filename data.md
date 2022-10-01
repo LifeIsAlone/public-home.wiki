@@ -1,0 +1,2 @@
+<img width="1412" alt="image" src="https://user-images.githubusercontent.com/20448972/193423465-a0e506cd-4bd9-4729-b5d2-5119b5de88b9.png">
+공공api 명세서에는 매입임대 id가 없어서 찾아보았다. 주거복지 === 매입임대 ..

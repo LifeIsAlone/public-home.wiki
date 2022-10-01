@@ -11,7 +11,7 @@
 apis.data.go.kr/B552555/lhLeaseNoticeInfo1/lhLeaseNoticeInfo1?serviceKey=YOURSERVICEKEY&PG_SZ=10&PAGE=1&PAN_NT_ST_DT=2022.09.01&UPP_AIS_TP_CD=13&PAN_NM=청년
 
 - 특정 공고 코드로 공급별 모집인원, 공급호수 알수 있음
-http://apis.data.go.kr/B552555/lhLeaseNoticeSplInfo1/getLeaseNoticeSplInfo1?serviceKey=YOURSERVICEKEY&SPL_INF_TP_CD=131&CCR_CNNT_SYS_DS_CD=03&PAN_ID=2015122300012438&UPP_AIS_TP_CD=13&AIS_TP_CD=26
+apis.data.go.kr/B552555/lhLeaseNoticeSplInfo1/getLeaseNoticeSplInfo1?serviceKey=YOURSERVICEKEY&SPL_INF_TP_CD=131&CCR_CNNT_SYS_DS_CD=03&PAN_ID=2015122300012438&UPP_AIS_TP_CD=13&AIS_TP_CD=26
 
 - 특정 공고 코드로 첨부 파일 다운로드 링크 알수 있음 ( 가장 중요 )
 apis.data.go.kr/B552555/lhLeaseNoticeDtlInfo1/getLeaseNoticeDtlInfo1?serviceKey=YOURSERVICEKEY&SPL_INF_TP_CD=131&CCR_CNNT_SYS_DS_CD=03&PAN_ID=2015122300012438&UPP_AIS_TP_CD=13&AIS_TP_CD=26
